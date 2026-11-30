@@ -1,0 +1,26 @@
+.zfr-wen,.zfr-blocked {
+  box-sizing:border-box; position:relative; z-index:10; font:600 12px/1.4 -apple-system,"PingFang SC",sans-serif;
+  color:#141414; background:#f5f3ed; border:1px solid #111; border-radius:3px;
+  box-shadow:2px 2px #111; cursor:pointer; padding:1px 5px;
+}
+.zfr-chip {
+  box-sizing:border-box; position:relative; z-index:10;
+  display:inline-flex; align-items:center; vertical-align:baseline; white-space:nowrap;
+  margin-inline-start:6px; padding:0 5px; border-radius:999px;
+  font:500 11px/16px -apple-system,"PingFang SC",sans-serif;
+  color:#8a8f98; background:transparent; border:1px solid rgba(128,128,128,.28);
+  box-shadow:none; opacity:.65; cursor:pointer;
+  transition:opacity .15s, color .15s, border-color .15s, background-color .15s;
+}
+.zfr-chip:hover,.zfr-chip[data-orig="1"] {
+  opacity:1; color:#111; border-color:rgba(0,0,0,.45); background:rgba(244,244,240,.92);
+}
+.zfr-wen { display:inline-flex; align-items:center; gap:3px; vertical-align:baseline; white-space:nowrap; margin-inline-start:.4em; background:#ff9ce6; padding:3px 7px }
+.zfr-wen[aria-pressed=true] { background:#ffd131 }
+.zfr-blocked { display:block; width:fit-content; margin:4px 0; padding:4px 8px }
+html:not(.zfr-noblock):not(.zfr-off) .zfr-blocked-content { display:none!important }
+html.zfr-noblock .zfr-blocked,html.zfr-off .zfr-blocked,
+html.zfr-off .zfr-chip,html.zfr-off .zfr-wen { display:none!important }
+.zfr-chip:focus-visible,.zfr-wen:focus-visible,.zfr-blocked:focus-visible {outline:2px solid #20877f;outline-offset:3px}
+.zfr-toasts { position:fixed; inset:auto 8px max(20px,env(safe-area-inset-bottom)); z-index:2147483646; display:grid; justify-items:center; gap:5px; pointer-events:none }
+.zfr-toast { box-sizing:border-box; max-width:min(92vw,440px); padding:8px 14px; border:1px solid #101010; border-radius:5px; background:#111; color:#fff; box-shadow:3px 3px #fc8de0; font:600 13px/1.45 -apple-system,"PingFang SC",sans-serif; overflow-wrap:anywhere }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zipp for Reddit</title><link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <span class="logo" aria-hidden="true">Z</span>
+  <div class="brand"><h1>Zipp for Reddit</h1><small>Alt+R 切换 · <span id="context">读取中</span></small></div>
+  <button id="enabled" aria-pressed="true">● 全站翻中文 ON</button>
+</header>
+<main>
+  <section class="tiles" aria-label="核心功能">
+    <button id="readOn"><i>🌐</i><b>阅读翻中文</b><small></small></button>
+    <button id="replyOn"><i>✍️</i><b>发送转英文</b><small></small></button>
+    <button id="blockOn"><i>🛡️</i><b>屏蔽谩骂</b><small></small></button>
+  </section>
+  <div id="workspace">
+    <section class="card strategy"><div><h2>回复语言策略</h2><p id="strategyHint"></p></div>
+      <div class="segments"><button id="follow">跟随对方</button><button id="english">总是英文</button></div>
+    </section>
+    <section class="card">
+      <div class="row"><h2>不翻译白名单</h2><span id="subTag"></span></div>
+      <div class="actions"><button id="currentSub">此板块看原文</button><button id="stripTlOn">仅屏蔽 ?tl= 机翻</button></div>
+      <div class="chips"><span>已豁免：</span><span id="entries"></span><button id="add" aria-expanded="false">＋ 板块/账号</button></div>
+      <form id="addForm" hidden><input id="entry" aria-label="板块或账号" placeholder="r/LocalLLaMA 或 u/sama" required><button>添加</button></form>
+    </section>
+  </div>
+</main>
+<section class="drawer">
+  <button id="drawer" aria-expanded="false" aria-controls="engineForm"><span>⚡ <span id="engine"></span></span><span id="direction">展开设置 ▾</span></button>
+  <form id="engineForm" hidden>
+    <label>服务商<select id="provider"></select></label>
+    <label>模型名<input id="model" required spellcheck="false"></label>
+    <label>接口地址<input id="base" type="url" required spellcheck="false"></label>
+    <label>API Key<input id="key" type="password" autocomplete="off" spellcheck="false"></label>
+    <p>未配置引擎或请求失败时，待译文字会发给 Google 翻译。Key 仅保存在此浏览器。</p>
+    <div class="row"><output id="pingStatus" role="status"></output><button id="save">测试并保存</button></div>
+  </form>
+</section>
+<div id="notice" role="status" hidden></div>
+<script type="module" src="popup.js"></script>
+</body></html>
