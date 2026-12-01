@@ -24,16 +24,23 @@
 | :---: | :---: |
 | <img src="docs/popup.png" width="320" alt="Zipp for Reddit 工作台" /> | <img src="docs/popup-engine.png" width="320" alt="Zipp for Reddit 翻译引擎设置" /> |
 
-## 安装使用（无需构建，10 秒加载）
+## 安装
 
-1. 克隆或下载本仓库源码：
-   ```bash
-   git clone https://github.com/dayu-999/zipp-for-reddit.git
-   ```
-2. Chrome 地址栏打开 `chrome://extensions`，开启右上角 **「开发者模式」**。
-3. 点击左上角 **「加载已解压的扩展程序」**，选择本仓库里的 `extension/` 文件夹即可直接使用。
+**从 Chrome 应用商店安装**：审核通过后补上链接。
 
-快捷键 **`Alt + R`** 随时一键开启 / 关闭当前页面翻译；点击工具栏 Zipp 图标打开工作台即可选模型、填 API Key 并测速。
+**从源码安装**：
+
+1. **下载这个仓库**（无需编译构建，任选一种方式）：
+   - 不会用命令：点本页右上角绿色 **`<> Code`** 按钮 → **`Download ZIP`**，下载后解压。
+   - 用 Git 命令：
+     ```bash
+     git clone https://github.com/dayu-999/zipp-for-reddit.git
+     ```
+2. **Chrome 打开 `chrome://extensions`**，打开右上角的 **「开发者模式」**。
+3. **点击左上角「加载已解压的扩展程序」**，选中解压后文件夹里的 **`extension`** 子文件夹（不是最外层文件夹）。
+4. **开始使用**：打开任意 [reddit.com](https://www.reddit.com) 页面即可自动翻译；不想配 Key 时默认走**免费 Google 翻译**直接可用。如需更自然的地道翻译与屏蔽谩骂，点浏览器右上角 Zipp 图标（拼图按钮里可固定），点底部 **「展开设置 ▾」** 选服务商、填 API Key 后点 **「测试并保存」**。
+
+快捷键 **`Alt + R`**（Mac 为 **`Option + R`**）随时开启 / 关闭当前页面翻译。
 
 ## 隐私与开源许可
 
